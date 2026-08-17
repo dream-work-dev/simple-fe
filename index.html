@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="Spencer Bell — Senior Software Engineer building AI-native enterprise SaaS, vendor platforms, and cloud infrastructure.">
+    <title>spencer bell | portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.0/animate.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Comfortaa:700" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js"
+        integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8=" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.1/css/all.css"
+        integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div id="loading">
+        <div id="spinner"></div>
+    </div>
+    <div id="particles-js"></div>
+    <div id="box">
+        <div class="box1 onlywide animated bounceOutLeft" style="animation-delay: 1700ms;"></div>
+        <div class="box2 onlywide animated bounceOutLeft" style="animation-delay: 1800ms;"></div>
+        <div class="box2 onlywide animated bounceOutLeft" style="animation-delay: 1900ms;"></div>
+        <div class="box2 animated bounceOutRight" style="animation-delay: 1900ms;"></div>
+        <div class="box2 onlywide animated bounceOutRight" style="animation-delay: 1800ms;"></div>
+        <div class="box2 onlywide animated bounceOutRight" style="animation-delay: 1700ms;"></div>
+    </div>
+    <a id="about" onclick="showabout()" class="animated fadeIn" style="animation-delay: 1000ms;">about</a>
+    <a id="work" onclick="showwork()" class="animated fadeIn" style="animation-delay: 1000ms;">work</a>
+    <a id="contact" onclick="showcontact()" class="animated fadeIn" style="animation-delay: 1000ms;">contact</a>
+    <a id="projects" onclick="showprojects()" class="animated fadeIn" style="animation-delay: 1000ms;">projects</a>
+    <div id="middle" class="animated slideInDown" style="animation-delay: 2000ms;">
+        <h1>spencer.</h1>
+        <h2>Senior Software Engineer / AI-Native SaaS / Human</h2>
+        <div id="menu">
+            <a onclick="showabout()">about</a>
+            <a onclick="showwork()">work</a>
+            <a onclick="showcontact()">contact</a>
+            <a onclick="showprojects()">projects</a>
+        </div>
+        <table>
+            <tr>
+                <td class="animated zoomIn" style="animation-delay:2.2s;"><a class="social"
+                        href="https://linkedin.com/in/spencer-bell-451827429" target="_blank" rel="noopener noreferrer"
+                        aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a></td>
+                <td class="animated zoomIn" style="animation-delay:2.4s;"><a class="social"
+                        href="https://github.com/zpencerguy" target="_blank" rel="noopener noreferrer"
+                        aria-label="GitHub"><i class="fab fa-github"></i></a></td>
+                <td class="animated zoomIn" style="animation-delay:2.6s;"><a class="social"
+                        href="mailto:spencerbell809@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a></td>
+            </tr>
+        </table>
+    </div>
+    <div id="projects_container" class="container">
+        <div class="close-btn" onclick="closeprojects()"><i class="fas fa-angle-right"></i></div>
+        <h1>projects.</h1>
+        <section>
+            <h2>selected work</h2>
+            <p>
+                A few products and platforms I have shipped across AI-native SaaS, vendor operations, and cloud infrastructure.
+            </p>
+            <div class="project_card">
+                <div class="project_info">
+                    <h3>Hyperbridge AI Reasoning Engine</h3>
+                    <p>AI-powered procurement capabilities that connect enterprise data, documents, supplier records, and workflow context across the Levelpath platform.</p>
+                    <div class="chip-row">
+                        <span>Python</span>
+                        <span>TypeScript</span>
+                        <span>LLMs</span>
+                        <span>OCR</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project_card">
+                <div class="project_info">
+                    <h3>Chewy Vendor Partner Portal</h3>
+                    <p>A self-service platform for vendor registration, onboarding, product information, inquiries, and ongoing partner operations.</p>
+                    <div class="chip-row">
+                        <span>Java</span>
+                        <span>Spring Boot</span>
+                        <span>React</span>
+                        <span>GraphQL</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project_card">
+                <div class="project_info">
+                    <h3>AWS Network Routing Tools</h3>
+                    <p>Internal Python tooling that extended routing capabilities across AWS network environments while preserving existing operational workflows.</p>
+                    <div class="chip-row">
+                        <span>Python</span>
+                        <span>AWS</span>
+                        <span>Automation</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project_card">
+                <div class="project_info">
+                    <h3>Network Fabrication Analytics</h3>
+                    <p>Metric collection, Redshift storage, and QuickSight dashboards that visualized performance data from network fabrication software.</p>
+                    <div class="chip-row">
+                        <span>Python</span>
+                        <span>Redshift</span>
+                        <span>QuickSight</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <div id="work_container" class="container">
+        <div class="close-btn" onclick="closework()"><i class="fas fa-angle-right"></i></div>
+        <h1>work.</h1>
+        <section>
+            <h2>experience</h2>
+            <p>
+                Senior Software Engineer with experience building AI-native enterprise SaaS, vendor-management platforms, cloud infrastructure tooling, and data-intensive applications.
+            </p>
+
+            <article class="experience">
+                <h3>Senior Software Engineer</h3>
+                <p class="experience-meta">Levelpath · Oct 2024 – Present · Wisconsin (Remote)</p>
+                <ul>
+                    <li>Engineer AI-powered procurement capabilities for the Hyperbridge AI Reasoning Engine and AI Assistant, connecting enterprise data, documents, and supplier context.</li>
+                    <li>Integrate large language models into production workflows that summarize procurement information and assist users with complex sourcing activities.</li>
+                    <li>Guide technical design across the engineering team through architecture feedback, code reviews, mentoring, and production-readiness support.</li>
+                </ul>
+                <div class="chip-row">
+                    <span>Python</span>
+                    <span>TypeScript</span>
+                    <span>React</span>
+                    <span>AWS</span>
+                    <span>LLMs</span>
+                </div>
+            </article>
+
+            <article class="experience">
+                <h3>Software Engineer II</h3>
+                <p class="experience-meta">Chewy · Nov 2021 – Oct 2024 · Wisconsin (Remote)</p>
+                <ul>
+                    <li>Designed and delivered full-stack capabilities for the Chewy Vendor Partner Portal, covering registration, onboarding, product information, and partner operations.</li>
+                    <li>Modernized legacy application components while keeping compatibility with established vendor records, business rules, and existing workflows.</li>
+                    <li>Served as a technical lead for the engineering team, directing solution design, reviewing code, and mentoring engineers.</li>
+                </ul>
+                <div class="chip-row">
+                    <span>Java</span>
+                    <span>Spring Boot</span>
+                    <span>React</span>
+                    <span>AWS</span>
+                    <span>Kafka</span>
+                </div>
+            </article>
+
+            <article class="experience">
+                <h3>Software Engineer</h3>
+                <p class="experience-meta">Amazon Web Services · Aug 2020 – Nov 2021 · Wisconsin</p>
+                <ul>
+                    <li>Extended large Python-based internal tools to support additional routing capabilities across AWS network environments.</li>
+                    <li>Translated network-routing requirements into maintainable application logic, validation rules, and supporting tests.</li>
+                    <li>Contributed to internal automation that reduced dependence on repetitive manual network-management processes.</li>
+                </ul>
+                <div class="chip-row">
+                    <span>Python</span>
+                    <span>AWS</span>
+                    <span>Networking</span>
+                    <span>Automation</span>
+                </div>
+            </article>
+
+            <article class="experience">
+                <h3>Software Development Intern</h3>
+                <p class="experience-meta">Amazon · Jun 2019 – Sep 2019 · Wisconsin</p>
+                <ul>
+                    <li>Developed Python data-collection classes that captured operational metrics from network fabrication software.</li>
+                    <li>Stored and queried performance data with Amazon Redshift and visualized it in Amazon QuickSight dashboards.</li>
+                    <li>Interviewed internal users to identify pain points and turn feedback into software and reporting improvements.</li>
+                </ul>
+                <div class="chip-row">
+                    <span>Python</span>
+                    <span>Redshift</span>
+                    <span>QuickSight</span>
+                </div>
+            </article>
+
+            <article class="experience">
+                <h3>Software Development</h3>
+                <p class="experience-meta">Ten Forward Consulting · May 2018 – Sep 2018 · Madison, WI</p>
+                <ul>
+                    <li>Designed an Angular-based web application supporting cryptocurrency trading and market-data workflows.</li>
+                    <li>Created Node.js data feeders that consumed external cryptocurrency exchange APIs and prepared data for the frontend.</li>
+                    <li>Integrated frontend components with backend data services and API endpoints on AWS-hosted environments.</li>
+                </ul>
+                <div class="chip-row">
+                    <span>Angular</span>
+                    <span>Node.js</span>
+                    <span>AWS</span>
+                    <span>REST APIs</span>
+                </div>
+            </article>
+
+            <article class="experience">
+                <h3>Software Development Intern</h3>
+                <p class="experience-meta">Ten Forward Consulting · Jun 2017 – Aug 2017 · Madison, WI</p>
+                <ul>
+                    <li>Researched Apache Solr architecture, indexing, querying, and enterprise search capabilities.</li>
+                    <li>Implemented a Java interface with the SolrJ client API and connected application components to Solr endpoints.</li>
+                    <li>Built prototype data environments with MySQL, MongoDB, and Apache Solr, then presented the platform’s use cases.</li>
+                </ul>
+                <div class="chip-row">
+                    <span>Java</span>
+                    <span>Apache Solr</span>
+                    <span>MySQL</span>
+                    <span>MongoDB</span>
+                </div>
+            </article>
+        </section>
+    </div>
+    <div id="about_container" class="container">
+        <div class="close-btn" onclick="closeabout()"><i class="fas fa-angle-left"></i></div>
+        <h1>about.</h1>
+        <section>
+            <h2>about me</h2>
+            <p>
+                Hello there! I'm Spencer Bell, a Senior Software Engineer based in Cuba City, Wisconsin. I build AI-native enterprise SaaS, vendor-management platforms, cloud infrastructure tooling, and data-intensive applications.
+            </p>
+            <p>
+                My work spans full-stack products with Python, TypeScript, React, AWS, APIs, and distributed backend systems. I combine hands-on software development with technical leadership across AI-assisted workflow automation, supplier onboarding, e-commerce platforms, network automation, and cloud-based application architecture.
+            </p>
+            <p>
+                I focus on modernizing legacy systems, turning complex operational requirements into scalable products, guiding engineering teams, and delivering reliable software across frontend, backend, data, and infrastructure layers.
+            </p>
+        </section>
+        <section>
+            <h2>education</h2>
+            <p>
+                Bachelor’s Degree in Computer Science<br>
+                University of Wisconsin–Madison · 2015 – 2019
+            </p>
+        </section>
+        <section>
+            <h2>skills</h2>
+            <p class="skills-line">
+                python, typescript, javascript, java, sql, react, angular, node.js, rest apis, graphql, aws, docker, ci/cd, postgresql, mysql, mongodb, large language models, ai agents, prompt engineering, ocr, system design
+            </p>
+        </section>
+    </div>
+    <div id="contact_container" class="container">
+        <div class="close-btn" onclick="closecontact()"><i class="fas fa-angle-down"></i></div>
+        <h1>contact.</h1>
+        <section>
+            <h2>contact me</h2>
+            <p>
+                Based in Cuba City, WI. The best way to reach me is email.
+            </p>
+            <p>
+                <a class="contact-email" href="mailto:spencerbell809@gmail.com">spencerbell809@gmail.com</a>
+            </p>
+            <form action="https://formsubmit.co/spencerbell809@gmail.com" method="POST">
+                <input type="hidden" name="_subject" value="Portfolio message for Spencer Bell">
+                <input type="hidden" name="_captcha" value="false">
+                <input name="name" type="text" placeholder="name" required />
+                <input name="email" type="email" placeholder="email" required /><br>
+                <textarea name="message" placeholder="your message" required rows="5"></textarea><br>
+                <button class="btn_one" type="submit">send</button>
+            </form>
+        </section>
+    </div>
+    <div id="footer">
+        made with ❤️ in wisconsin <br> <a href="mailto:spencerbell809@gmail.com">spencer bell</a>
+    </div>
+    <script src="index.js" type="text/javascript"></script>
+    <script src="particles.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
